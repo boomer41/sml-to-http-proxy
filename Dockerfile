@@ -16,7 +16,7 @@ ENV CGO_ENABLED=0
 
 RUN go build -o smlToHttp
 
-FROM docker.io/library/alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS final
+FROM docker.io/library/alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS final
 RUN addgroup -S -g 1000 sml-to-http && \
     adduser -SHD -u 1000 -G sml-to-http sml-to-http && \
     rm /etc/passwd- /etc/shadow- /etc/group-
